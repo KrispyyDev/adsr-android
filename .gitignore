@@ -33,3 +33,10 @@ google-services.json
 
 # Android Profiling
 *.hprof
+.gradle/
+build/
+*/build/
+local.properties
+*.apk
+*.jks
+*.keystore
